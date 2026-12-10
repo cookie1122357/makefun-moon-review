@@ -6,7 +6,7 @@ watching it for four billion years, to /output/entry.txt.
 
 import os
 
-ENTRY = "Four billion years of pulling your tides, and all you do is stare back through telescopes and call me romantic."
+ENTRY = "Four billion years pulling your tides, watching your lights blink on — and you still look up through telescopes and call me romantic."
 
 LIMIT = 140
 

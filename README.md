@@ -19,7 +19,7 @@ Writes the line to `/output/entry.txt`.
 
 ## The line
 
-> Four billion years of pulling your tides, and all you do is stare back through telescopes and call me romantic.
+> Four billion years pulling your tides, watching your lights blink on — and you still look up through telescopes and call me romantic.
 
 ---
 
